@@ -1,0 +1,86 @@
+.wildlife {
+    padding: 80px 8%;
+    background: #e6efe1;
+}
+
+.wildlife-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.wildlife-heading h2 {
+    font-size: 36px;
+    color: #234b35;
+    margin-bottom: 12px;
+}
+
+.wildlife-heading p {
+    color: #666;
+    font-size: 17px;
+}
+
+.wildlife-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.wildlife-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.wildlife-card:hover {
+    transform: translateY(-8px);
+}
+
+.wildlife-icon {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.wildlife-card h3 {
+    color: #234b35;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.wildlife-card span {
+    color: #777;
+    font-size: 14px;
+}
+
+.wildlife-card p {
+    color: #666;
+    line-height: 1.6;
+    margin: 18px 0;
+}
+
+.wildlife-card button {
+    background: #234b35;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.wildlife-card button:hover {
+    background: #d28b35;
+}
+
+@media (max-width: 650px) {
+    .wildlife-container {
+        grid-template-columns: 1fr;
+    }
+
+    .wildlife-heading h2 {
+        font-size: 27px;
+    }
+}

@@ -1,0 +1,21 @@
+
+.hero {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  background: #f5f1e8;
+}
+
+.hero h1 {
+  font-size: 55px;
+  color: #234b35;
+}
+
+.hero p {
+  font-size: 20px;
+  color: #555;
+}

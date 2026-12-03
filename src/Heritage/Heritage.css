@@ -1,0 +1,70 @@
+.heritage {
+    padding: 80px 8%;
+    background: #ffffff;
+}
+
+.heritage-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.heritage-heading h2 {
+    font-size: 36px;
+    color: #234b35;
+    margin-bottom: 15px;
+}
+
+.heritage-heading p {
+    color: #666;
+    font-size: 17px;
+}
+
+.heritage-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.heritage-card {
+    padding: 30px 22px;
+    text-align: center;
+    background: #f8f8f2;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.heritage-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+}
+
+.heritage-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.heritage-card h3 {
+    color: #234b35;
+    margin-bottom: 12px;
+}
+
+.heritage-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+    .heritage-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .heritage-container {
+        grid-template-columns: 1fr;
+    }
+
+    .heritage-heading h2 {
+        font-size: 27px;
+    }
+}
