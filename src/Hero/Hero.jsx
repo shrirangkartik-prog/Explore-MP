@@ -1,15 +1,12 @@
-
 import "./Hero.css";
+import heroImage from "../assets/hero-mp.png";
 
 function Hero() {
   return (
-    <section className="hero">
-      <h1>Explore MP</h1>
-      <p>The Heart of Incredible India</p>
-      <p>
-        Discover the beauty, culture, heritage and wildlife
-        of Madhya Pradesh.
-      </p>
+    <section
+      className="hero"
+      style={{ backgroundImage: `url(${heroImage})` }}
+    >
     </section>
   );
 }

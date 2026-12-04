@@ -1,5 +1,9 @@
-
 import "./Destinations.css";
+import DestinationCard from "./DestinationCard";
+import khajuraho from "../assets/khajuraho.png";
+import orchha from "../assets/orchha.jpg";
+import bhedaghat from "../assets/bhedaghat.jpg";
+import pachmarhi from "../assets/pachmarhi.jpg";
 
 function Destinations() {
     const places = [
@@ -7,25 +11,25 @@ function Destinations() {
             name: "Khajuraho",
             description: "Explore magnificent temples and ancient architecture.",
             location: "Chhatarpur, MP",
-            icon: "🏛️",
+            image: khajuraho,
         },
         {
             name: "Orchha",
             description: "Discover royal palaces, forts and beautiful history.",
-            location: "Niwari, MP",
-            icon: "🏰",
+            location: "Niwari, MP",           
+            image: orchha,
         },
         {
             name: "Bhedaghat",
             description: "Experience stunning marble rocks and waterfalls.",
             location: "Jabalpur, MP",
-            icon: "🏞️",
+            image: bhedaghat,
         },
         {
             name: "Pachmarhi",
             description: "Enjoy green hills, waterfalls and natural beauty.",
             location: "Narmadapuram, MP",
-            icon: "🌿",
+            image: pachmarhi,
         },
     ];
 
@@ -39,20 +43,15 @@ function Destinations() {
             </div>
 
             <div className="destination-container">
-                {places.map((place, index) => (
-                    <div className="destination-card" key={index}>
-                        <div className="destination-icon">
-                            {place.icon}
-                        </div>
-
-                        <h3>{place.name}</h3>
-
-                        <p>{place.description}</p>
-
-                        <span>📍 {place.location}</span>
-
-                        <button>Explore More</button>
-                    </div>
+                {places.map((place) => (
+                    <DestinationCard
+                        key={place.name}
+                        name={place.name}
+                        description={place.description}
+                        location={place.location}
+                        icon={place.icon}
+                        image={place.image}
+                    />
                 ))}
             </div>
         </section>

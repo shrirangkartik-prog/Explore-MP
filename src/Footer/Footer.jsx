@@ -8,6 +8,7 @@ function Footer() {
 
                 {/* About Section */}
                 <div className="footer-about">
+                <div className="footer-about" id="about"></div>
                     <h2>Explore MP</h2>
                     <p>
                         Discover Madhya Pradesh, the Heart of Incredible India.

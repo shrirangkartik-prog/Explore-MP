@@ -1,4 +1,5 @@
 
+import { NavLink } from "react-router-dom";
 import "./Navbar.css";
 
 function Navbar() {
@@ -12,10 +13,29 @@ function Navbar() {
 
             {/* Navigation Links */}
             <ul className="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#destinations">Destinations</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <NavLink to="/">Home</NavLink>
+                </li>
+
+                <li>
+                    <NavLink to="/destinations">Destinations</NavLink>
+                </li>
+
+                <li>
+                    <NavLink to="/heritage">Heritage</NavLink>
+                </li>
+
+                <li>
+                    <NavLink to="/wildlife">Wildlife</NavLink>
+                </li>
+
+                <li>
+                    <NavLink to="/experiences">Experiences</NavLink>
+                </li>
+
+                <li>
+                    <NavLink to="/about">About</NavLink>
+                </li>
             </ul>
 
         </nav>
