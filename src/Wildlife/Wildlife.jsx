@@ -1,5 +1,5 @@
-
 import "./Wildlife.css";
+import WildlifeCard from "./WildlifeCard";
 
 function Wildlife() {
     const parks = [
@@ -29,20 +29,14 @@ function Wildlife() {
             </div>
 
             <div className="wildlife-container">
-                {parks.map((park, index) => (
-                    <div className="wildlife-card" key={index}>
-                        <div className="wildlife-icon">
-                            {park.icon}
-                        </div>
-
-                        <h3>{park.name}</h3>
-
-                        <span>📍 {park.location}</span>
-
-                        <p>{park.description}</p>
-
-                        <button>Explore More</button>
-                    </div>
+               {parks.map((park) => (
+                    <WildlifeCard
+                        key={park.name}
+                        name={park.name}
+                        description={park.description}
+                        location={park.location}
+                        icon={park.icon}
+                    />
                 ))}
             </div>
         </section>

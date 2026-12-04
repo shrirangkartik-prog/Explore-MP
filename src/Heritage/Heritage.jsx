@@ -1,5 +1,5 @@
-
 import "./Heritage.css";
+import HeritageCard from "./HeritageCard";
 
 function Heritage() {
     const heritagePlaces = [
@@ -36,15 +36,13 @@ function Heritage() {
             </div>
 
             <div className="heritage-container">
-                {heritagePlaces.map((place, index) => (
-                    <div className="heritage-card" key={index}>
-                        <div className="heritage-icon">
-                            {place.icon}
-                        </div>
-
-                        <h3>{place.name}</h3>
-                        <p>{place.description}</p>
-                    </div>
+                {heritagePlaces.map((place) => (
+                    <HeritageCard
+                        key={place.name}
+                        name={place.name}
+                        description={place.description}
+                        icon={place.icon}
+                    />
                 ))}
             </div>
         </section>

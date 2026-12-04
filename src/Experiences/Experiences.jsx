@@ -1,5 +1,5 @@
-
 import "./Experiences.css";
+import ExperienceCard from "./ExperienceCard";
 
 function Experiences() {
     const experiences = [
@@ -36,18 +36,14 @@ function Experiences() {
             </div>
 
             <div className="experiences-container">
-                {experiences.map((experience, index) => (
-                    <div className="experience-card" key={index}>
-                        <div className="experience-icon">
-                            {experience.icon}
-                        </div>
-
-                        <h3>{experience.title}</h3>
-
-                        <p>{experience.description}</p>
-
-                        <span>{experience.activities}</span>
-                    </div>
+                 {experiences.map((item, index) => (
+                    <ExperienceCard
+                        key={index}
+                        title={item.title}
+                        icon={item.icon}
+                        description={item.description}
+                        activities={item.activities}
+                    />
                 ))}
             </div>
         </section>

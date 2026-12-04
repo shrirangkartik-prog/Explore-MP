@@ -1,0 +1,66 @@
+.destination-card {
+    height: 380px;
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+
+.destination-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top,
+            rgba(0, 0, 0, 0.85),
+            rgba(0, 0, 0, 0.05));
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+}
+
+.destination-info {
+    position: relative;
+    z-index: 1;
+    padding: 25px;
+    color: white;
+    width: 100%;
+}
+
+.destination-info span {
+    font-size: 28px;
+}
+
+.destination-info h3 {
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.destination-info p {
+    font-size: 14px;
+    margin: 8px 0;
+    line-height: 1.5;
+}
+
+.destination-info button {
+    margin-top: 12px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #e5a93d;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.destination-info button:hover {
+    background: #c78b25;
+}
