@@ -1,6 +1,6 @@
 import "./Hero.css";
 import heroImage from "../assets/hero-mp.png";
-import heroMobile from "../assets/hero-Mobile.png"
+import heroMobile from "../assets/hero-mobile.png";
 
 function Hero() {
   return (
