@@ -1,8 +1,16 @@
 
+import { useState } from "react";
 import { NavLink } from "react-router-dom";
 import "./Navbar.css";
 
 function Navbar() {
+
+    const [menuOpen, setMenuOpen] = useState(false);
+
+    const closeMenu = () => {
+        setMenuOpen(false);
+    };
+
     return (
         <nav className="navbar">
 
@@ -11,31 +19,43 @@ function Navbar() {
                 Explore <span>MP</span>
             </div>
 
+            {/* Hamburger Menu Button */}
+            <button
+                className="menu-toggle"
+                onClick={() => setMenuOpen(!menuOpen)}
+                aria-label="Toggle navigation menu"
+                aria-expanded={menuOpen}
+            >
+                {menuOpen ? "✕" : "☰"}
+            </button>
+
             {/* Navigation Links */}
-            <ul className="nav-links">
+            <ul className={`nav-links ${menuOpen ? "active" : ""}`}>
+
                 <li>
-                    <NavLink to="/">Home</NavLink>
+                    <NavLink to="/" onClick={closeMenu}>Home</NavLink>
                 </li>
 
                 <li>
-                    <NavLink to="/destinations">Destinations</NavLink>
+                    <NavLink to="/destinations" onClick={closeMenu}>Destinations</NavLink>
                 </li>
 
                 <li>
-                    <NavLink to="/heritage">Heritage</NavLink>
+                    <NavLink to="/heritage" onClick={closeMenu}>Heritage</NavLink>
                 </li>
 
                 <li>
-                    <NavLink to="/wildlife">Wildlife</NavLink>
+                    <NavLink to="/wildlife" onClick={closeMenu}>Wildlife</NavLink>
                 </li>
 
                 <li>
-                    <NavLink to="/experiences">Experiences</NavLink>
+                    <NavLink to="/experiences" onClick={closeMenu}>Experiences</NavLink>
                 </li>
 
                 <li>
-                    <NavLink to="/about">About</NavLink>
+                    <NavLink to="/about" onClick={closeMenu}>About</NavLink>
                 </li>
+
             </ul>
 
         </nav>

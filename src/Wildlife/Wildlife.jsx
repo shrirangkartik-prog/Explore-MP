@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 import "./Wildlife.css";
 import WildlifeCard from "./WildlifeCard";
