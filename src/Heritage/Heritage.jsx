@@ -1,4 +1,3 @@
-
 import "./Heritage.css";
 import HeritageCard from "./HeritageCard";
 

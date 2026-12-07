@@ -1,11 +1,16 @@
 import "./Hero.css";
 import heroImage from "../assets/hero-mp.png";
+import heroMobile from "../assets/hero-Mobile.png"
 
 function Hero() {
   return (
     <section
       className="hero"
-      style={{ backgroundImage: `url(${heroImage})` }}
+      style={{
+        "--hero-desktop": `url(${heroImage})`,
+        "--hero-mobile": `url(${heroMobile})`,
+      }}
+
     >
     </section>
   );

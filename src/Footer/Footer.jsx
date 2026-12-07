@@ -1,4 +1,3 @@
-
 import "./Footer.css";
 
 function Footer() {
@@ -7,8 +6,8 @@ function Footer() {
             <div className="footer-container">
 
                 {/* About Section */}
-                <div className="footer-about">
-                <div className="footer-about" id="about"></div>
+            
+                <div className="footer-about" id="about">
                     <h2>Explore MP</h2>
                     <p>
                         Discover Madhya Pradesh, the Heart of Incredible India.

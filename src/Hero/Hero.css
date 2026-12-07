@@ -1,8 +1,44 @@
+/* Desktop */
 .hero {
-  min-height: 85vh;
   width: 100%;
+  min-height: 85vh;
 
+  background-image: var(--hero-desktop);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+}
+
+/* Laptop */
+@media (max-width: 1024px) {
+  .hero {
+    min-height: 75vh;
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .hero {
+    min-height: 75vh;
+    background-image: var(--hero-mobile);
+    background-size: 100% 100%;
+    background-position: center;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .hero {
+    min-height: 85svh;
+    background-image: var(--hero-mobile);
+    background-size: 100% 100%;
+    background-position: center;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 375px) {
+  .hero {
+    min-height: 80svh;
+  }
 }

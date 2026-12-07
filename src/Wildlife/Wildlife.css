@@ -114,3 +114,22 @@
         height: 230px;
     }
 }
+
+/* Google Maps Button */
+
+.wildlife-map-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 22px;
+    background: #234b35;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.wildlife-map-link:hover {
+    background: #16856f;
+    transform: translateY(-2px);
+}

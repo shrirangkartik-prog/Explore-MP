@@ -64,21 +64,59 @@
     border-radius: 2px;
 }
 
-/* Responsive Design */
+/* Hamburger Button */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #234b35;
+    cursor: pointer;
+}
+
+/* Mobile Responsive Design */
 @media (max-width: 768px) {
+
     .navbar {
-        flex-direction: column;
-        gap: 18px;
-        padding: 18px 5%;
+        padding: 16px 5%;
+        flex-direction: row;
+        position: sticky;
     }
 
+    .logo {
+        font-size: 23px;
+    }
+
+    /* Show Hamburger */
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Mobile Navigation Menu */
     .nav-links {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 25px 0;
+        background-color: #ffffff;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Show Menu When Active */
+    .nav-links.active {
+        display: flex;
     }
 
     .nav-links a {
-        font-size: 14px;
+        font-size: 16px;
+    }
+
+    .nav-links a.active::after {
+        bottom: -5px;
     }
 }

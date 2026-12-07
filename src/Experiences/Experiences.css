@@ -1,6 +1,6 @@
 .experiences {
     padding: 80px 8%;
-    background: #fffaf0;
+    background: #f8f8f2;
 }
 
 .experiences-heading {
@@ -50,14 +50,14 @@
 }
 
 .experience-card p {
-    color: #666;
+    color: #222;
     line-height: 1.7;
     margin-bottom: 20px;
 }
 
 .experience-card span {
     color: #b47727;
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 600;
 }
 
