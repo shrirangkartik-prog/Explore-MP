@@ -4,8 +4,8 @@ import DestinationCard from "./DestinationCard";
 
 import khajuraho from "../assets/khajuraho.png";
 import orchha from "../assets/orchha.jpg";
-import bhedaghat from "../assets/bhedaghat.jpg";
-import pachmarhi from "../assets/pachmarhi.jpg";
+import bhedaghat from "../assets/Bhedaghat.jpg";
+import pachmarhi from "../assets/Pachmarhi.jpg";
 
 function Destinations() {
     const [descriptions, setDescriptions] = useState({});
