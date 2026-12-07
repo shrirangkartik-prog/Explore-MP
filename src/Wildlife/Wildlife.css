@@ -27,11 +27,11 @@
     margin: auto;
 }
 
+/* Wildlife Card */
 .wildlife-card {
     background: white;
-    padding: 35px 25px;
     border-radius: 14px;
-    text-align: center;
+    overflow: hidden;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
     transition: transform 0.3s ease;
 }
@@ -40,9 +40,33 @@
     transform: translateY(-8px);
 }
 
+/* Wildlife Image */
+.wildlife-image {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+}
+
+.wildlife-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.wildlife-card:hover .wildlife-image img {
+    transform: scale(1.08);
+}
+
+/* Wildlife Content */
+.wildlife-content {
+    padding: 25px;
+    text-align: center;
+}
+
 .wildlife-icon {
-    font-size: 60px;
-    margin-bottom: 15px;
+    font-size: 45px;
+    margin-bottom: 12px;
 }
 
 .wildlife-card h3 {
@@ -69,12 +93,14 @@
     padding: 12px 24px;
     border-radius: 6px;
     cursor: pointer;
+    transition: 0.3s ease;
 }
 
 .wildlife-card button:hover {
     background: #d28b35;
 }
 
+/* Responsive Design */
 @media (max-width: 650px) {
     .wildlife-container {
         grid-template-columns: 1fr;
@@ -82,5 +108,9 @@
 
     .wildlife-heading h2 {
         font-size: 27px;
+    }
+
+    .wildlife-image {
+        height: 230px;
     }
 }
