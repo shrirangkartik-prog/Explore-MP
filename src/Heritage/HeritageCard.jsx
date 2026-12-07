@@ -1,14 +1,23 @@
-function HeritageCard({ name, description, icon }) {
+
+function HeritageCard({ name, description, icon, image }) {
     return (
         <div className="heritage-card">
 
-            <div className="heritage-icon">
-                {icon}
+            <div className="heritage-image">
+                <img src={image} alt={name} />
             </div>
 
-            <h3>{name}</h3>
+            <div className="heritage-content">
 
-            <p>{description}</p>
+                <div className="heritage-icon">
+                    {icon}
+                </div>
+
+                <h3>{name}</h3>
+
+                <p>{description}</p>
+
+            </div>
 
         </div>
     );

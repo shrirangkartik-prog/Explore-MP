@@ -1,20 +1,71 @@
-function WildlifeCard({ name, location, description, icon }) {
-    return (
-        <div className="wildlife-card">
 
-            <div className="wildlife-icon">
-                {icon}
+import { useState } from "react";
+
+function WildlifeCard({
+    name,
+    description,
+    location,
+    icon,
+    image,
+    wikiDescription,
+}) {
+    const [showDetails, setShowDetails] = useState(false);
+
+    return (
+        <>
+            <div className="wildlife-card">
+
+                <div className="wildlife-image">
+                    <img src={image} alt={name} />
+                </div>
+
+                <div className="wildlife-content">
+
+                    <div className="wildlife-icon">
+                        {icon}
+                    </div>
+
+                    <h3>{name}</h3>
+
+                    <span>📍{location}</span>
+
+                    <p>{description}</p>
+
+                    <button onClick={() => setShowDetails(true)}>
+                        Explore More
+                    </button>
+
+                </div>
+
             </div>
 
-            <h3>{name}</h3>
+            {showDetails && (
+                <div className="destination-modal">
+                    <div className="modal-content">
 
-            <span>📍 {location}</span>
+                        <button
+                            className="modal-close"
+                            onClick={() => setShowDetails(false)}
+                        >
+                            ✕
+                        </button>
 
-            <p>{description}</p>
+                        <img src={image} alt={name} />
 
-            <button>Explore More</button>
+                        <h2>{name}</h2>
 
-        </div>
+                        <p className="modal-location">
+                            📍 {location}
+                        </p>
+
+                        <p>
+                            {wikiDescription || description}
+                        </p>
+
+                    </div>
+                </div>
+            )}
+        </>
     );
 }
 

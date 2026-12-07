@@ -19,41 +19,69 @@
     font-size: 17px;
 }
 
+/* Heritage Grid */
 .heritage-container {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 25px;
 }
 
+/* Heritage Card */
 .heritage-card {
-    padding: 30px 22px;
-    text-align: center;
     background: #f8f8f2;
-    border-radius: 12px;
+    border-radius: 14px;
+    overflow: hidden;
     transition: 0.3s ease;
 }
 
 .heritage-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+}
+
+/* Heritage Image */
+.heritage-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.heritage-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.heritage-card:hover .heritage-image img {
+    transform: scale(1.08);
+}
+
+/* Heritage Content */
+.heritage-content {
+    padding: 22px;
+    text-align: center;
 }
 
 .heritage-icon {
-    font-size: 50px;
-    margin-bottom: 15px;
+    font-size: 35px;
+    margin-bottom: 10px;
 }
 
 .heritage-card h3 {
     color: #234b35;
     margin-bottom: 12px;
+    font-size: 20px;
 }
 
 .heritage-card p {
     color: #666;
     line-height: 1.6;
+    font-size: 15px;
 }
 
-@media (max-width: 900px) {
+/* Responsive Design */
+@media (max-width: 1000px) {
     .heritage-container {
         grid-template-columns: repeat(2, 1fr);
     }
