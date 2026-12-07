@@ -4,12 +4,12 @@ import { useEffect } from "react";
 import Navbar from "./components/Navbar/Navbar";
 import Footer from "./Footer/Footer";
 
-import Home from "./Pages/home";
-import Destination from "./Pages/destination";
-import HeritagePage from "./Pages/heritage";
-import WildlifePage from "./Pages/wildlife";
-import ExperiencesPage from "./Pages/experiences";
-import About from "./Pages/about";
+import Home from "./Pages/Home";
+import Destination from "./Pages/Destination";
+import HeritagePage from "./Pages/Heritage";
+import WildlifePage from "./Pages/Wildlife";
+import ExperiencesPage from "./Pages/Experiences";
+import About from "./Pages/About";
 
 import "./App.css";
 
